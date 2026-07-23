@@ -1,5 +1,5 @@
 ## Sushitopia - Growtopia inspired 2D Game
-A childhood game of mine and I decided to recreate it!
+A childhood game I loved and I recreated it from scratch!
 
 ## Features
 - 2D tile world
