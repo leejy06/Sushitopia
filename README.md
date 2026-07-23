@@ -1,7 +1,4 @@
-
-# Growtopia-style 2D Sandbox Starter in C++
-
-
+## Sushitopia - Growtopia inspired 2D Game
 
 ## Features
 - 2D tile world
@@ -40,16 +37,6 @@ Sushitopia.exe
 ## Compile using Visual Studio Developer Command Prompt
 
 ```bat
-cl main.cpp user32.lib gdi32.lib /Fe:GrowtopiaStarter.exe
+cl main.cpp user32.lib gdi32.lib /Fe:Sushitopia.exe
 ```
 
-## Notes
-This is a starter project, not a full Growtopia clone.
-You can add:
-- Multiplayer
-- Inventory
-- Saving/loading world
-- Login system
-- More blocks
-- Enemies
-- Item drops
