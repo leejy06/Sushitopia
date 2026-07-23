@@ -1,6 +1,6 @@
 @echo off
 echo Building Sushitopia.exe...
-g++ */*.cpp *.cpp -lgdi32 -mwindows -o GrowtopiaStarter.exe
+g++ */*.cpp *.cpp -lgdi32 -mwindows -o Sushitopia.exe
 if %errorlevel% neq 0 (
     echo Build failed. Make sure MinGW-w64 g++ is installed and added to PATH.
     pause
