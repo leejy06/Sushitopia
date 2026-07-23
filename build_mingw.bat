@@ -1,10 +1,21 @@
 @echo off
-echo Building Sushitopia.exe...
-g++ */*.cpp *.cpp -lgdi32 -mwindows -o Sushitopia.exe
-if %errorlevel% neq 0 (
-    echo Build failed. Make sure MinGW-w64 g++ is installed and added to PATH.
+title Sushitopia Compiler
+
+
+echo Compiling Sushitopia
+
+g++ -mwindows -lgdi32 -o Sushitopia.exe main.cpp world\*.cpp player\*.cpp drops\*.cpp inventory\*.cpp graphics\*.cpp save\*.cpp
+
+if errorlevel 1 (
+    echo.
+    echo Compilation failed.
     pause
-    exit /b %errorlevel%
+    exit /b 1
 )
-echo Done! Run Sushitopia.exe
+
+echo.
+echo Compilation successful.
+echo Sushitopia.exe created.
+
+
 pause
