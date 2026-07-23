@@ -25,7 +25,7 @@
 Install MinGW-w64, then open CMD in this folder and run:
 
 ```bat
-g++ */*.cpp *.cpp -lgdi32 -mwindows -o Sushitopia.exe
+g++ -mwindows -lgdi32 -o Sushitopia.exe main.cpp world\*.cpp player\*.cpp drops\*.cpp inventory\*.cpp graphics\*.cpp save\*.cpp
 ```
 
 Then run:
@@ -34,9 +34,4 @@ Then run:
 Sushitopia.exe
 ```
 
-## Compile using Visual Studio Developer Command Prompt
-
-```bat
-cl main.cpp user32.lib gdi32.lib /Fe:Sushitopia.exe
-```
 
