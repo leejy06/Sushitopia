@@ -25,7 +25,7 @@
 Install MinGW-w64, then open CMD in this folder and run:
 
 ```bat
-g++ main.cpp -o Sushitopia.exe -mwindows -lgdi32 -luser32
+g++ */*.cpp *.cpp -lgdi32 -mwindows -o Sushitopia.exe
 ```
 
 Then run:
